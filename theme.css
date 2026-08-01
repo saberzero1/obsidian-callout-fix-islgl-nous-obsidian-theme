@@ -360,20 +360,20 @@ settings:
   --callout-title-padding: 0 0 0.4em 0;
   --callout-content-padding: 0;
 
-  --callout-note:      107, 142, 94;
-  --callout-abstract:  150, 138, 118;
-  --callout-info:      160, 155, 110;
-  --callout-todo:      84, 106, 123;
-  --callout-tip:       107, 142, 94;
-  --callout-success:   107, 142, 94;
-  --callout-question:  184, 140, 62;
-  --callout-warning:   200, 136, 63;
-  --callout-failure:   181, 51, 51;
-  --callout-danger:    181, 51, 51;
-  --callout-bug:       181, 51, 51;
-  --callout-example:   201, 100, 66;
-  --callout-quote:     110, 74, 90;
-  --callout-important: 201, 100, 66;
+  --callout-note:      rgb(107, 142, 94);
+  --callout-abstract:  rgb(150, 138, 118);
+  --callout-info:      rgb(160, 155, 110);
+  --callout-todo:      rgb(84, 106, 123);
+  --callout-tip:       rgb(107, 142, 94);
+  --callout-success:   rgb(107, 142, 94);
+  --callout-question:  rgb(184, 140, 62);
+  --callout-warning:   rgb(200, 136, 63);
+  --callout-failure:   rgb(181, 51, 51);
+  --callout-danger:    rgb(181, 51, 51);
+  --callout-bug:       rgb(181, 51, 51);
+  --callout-example:   rgb(201, 100, 66);
+  --callout-quote:     rgb(110, 74, 90);
+  --callout-important: rgb(201, 100, 66);
 
   /* graph view */
   --graph-line:         var(--nous-border-warm);
@@ -613,20 +613,20 @@ settings:
   --scrollbar-active-thumb-bg: rgba(245, 244, 237, 0.35);
   --scrollbar-thumb-bg:        rgba(245, 244, 237, 0.12);
 
-  --callout-note:      143, 166, 125;
-  --callout-abstract:  180, 168, 148;
-  --callout-info:      190, 184, 140;
-  --callout-todo:      138, 160, 176;
-  --callout-tip:       143, 166, 125;
-  --callout-success:   143, 166, 125;
-  --callout-question:  212, 168, 92;
-  --callout-warning:   224, 160, 106;
-  --callout-failure:   224, 133, 133;
-  --callout-danger:    224, 133, 133;
-  --callout-bug:       224, 133, 133;
-  --callout-example:   217, 119, 87;
-  --callout-quote:     166, 136, 152;
-  --callout-important: 217, 119, 87;
+  --callout-note:      rgb(143, 166, 125);
+  --callout-abstract:  rgb(180, 168, 148);
+  --callout-info:      rgb(190, 184, 140);
+  --callout-todo:      rgb(138, 160, 176);
+  --callout-tip:       rgb(143, 166, 125);
+  --callout-success:   rgb(143, 166, 125);
+  --callout-question:  rgb(212, 168, 92);
+  --callout-warning:   rgb(224, 160, 106);
+  --callout-failure:   rgb(224, 133, 133);
+  --callout-danger:    rgb(224, 133, 133);
+  --callout-bug:       rgb(224, 133, 133);
+  --callout-example:   rgb(217, 119, 87);
+  --callout-quote:     rgb(166, 136, 152);
+  --callout-important: rgb(217, 119, 87);
 
   --graph-line:         #2a2a28;
   --graph-node:         #d5d2c6;
